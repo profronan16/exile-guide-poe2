@@ -1,0 +1,13 @@
+node_modules/
+data/*.json
+*.log
+dist/
+worker/assets.generated.mjs
+.sites-runtime/
+.sites-checkout/
+/data/
+.env
+.env.*
+!.env.example
+*.tar.gz
+*.zip

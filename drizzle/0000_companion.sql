@@ -1,0 +1,1 @@
+CREATE TABLE companion_state (id TEXT PRIMARY KEY, revision INTEGER NOT NULL DEFAULT 0, payload TEXT NOT NULL);

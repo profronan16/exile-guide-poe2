@@ -1,0 +1,24 @@
+{
+  "name": "exile-guide",
+  "version": "1.0.0",
+  "description": "Guia de campanha POE 2 em português",
+  "main": "desktop.cjs",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node scripts/test.mjs",
+    "start": "node src/server.mjs",
+    "overlay": "electron .",
+    "build:cloud": "node scripts/build-cloud.mjs"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "esbuild": "^0.28.2"
+  }
+}

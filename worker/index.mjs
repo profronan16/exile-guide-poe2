@@ -1,4 +1,4 @@
-import {metadata,tasks,purchases,source} from '../src/guide.mjs';
+import {metadata,tasks,purchases,skillSets,statFields,source} from '../src/guide.mjs';
 import {initialState,patchCloudState} from '../src/cloud-state.mjs';
 import {parsePobXml} from '../src/pob-xml.mjs';
 import assets from './assets.generated.mjs';

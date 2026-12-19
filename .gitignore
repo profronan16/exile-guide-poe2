@@ -11,3 +11,6 @@ worker/assets.generated.mjs
 !.env.example
 *.tar.gz
 *.zip
+/online/
+
+.openai/
